@@ -1,6 +1,6 @@
 # Core dependencies
 boto3>=1.34.0
-pyyaml>=6.0
+pyyaml>=6.0.4
 kubernetes>=28.1.0    # get_eks_workloads_inventory.py, get_eks_cluster_audit.py
 
 # Optional / Tool dependencies
